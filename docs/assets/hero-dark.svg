@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="LiteLoaderFixerR — 基于 PeNet 特征扫描定位 QQNT 关键函数的修复原型">
+  <defs>
+    <linearGradient id="llf-dark-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0A1A"/>
+      <stop offset="52%" stop-color="#12122B"/>
+      <stop offset="100%" stop-color="#0A1120"/>
+    </linearGradient>
+    <radialGradient id="llf-dark-glow1" cx="16%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.25"/>
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="llf-dark-glow2" cx="84%" cy="72%" r="46%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#6366F1" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="llf-dark-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="58%" stop-color="#C084FC" stop-opacity="0.9"/>
+      <stop offset="84%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="llf-dark-wordmark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="68%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <pattern id="llf-dark-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#312E81" fill-opacity="0.55"/>
+    </pattern>
+    <clipPath id="llf-dark-clip">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#llf-dark-clip)">
+    <rect width="1200" height="320" fill="url(#llf-dark-bg)"/>
+    <rect width="1200" height="320" fill="url(#llf-dark-grid)"/>
+    <rect width="1200" height="320" fill="url(#llf-dark-glow1)"/>
+    <rect width="1200" height="320" fill="url(#llf-dark-glow2)"/>
+
+    <rect x="0" y="0" width="1200" height="2" fill="url(#llf-dark-accent)"/>
+    <rect x="0" y="318" width="1200" height="2" fill="url(#llf-dark-accent)" opacity="0.5"/>
+
+    <!-- Left PE Binary Reticle & Section Patch Emblem -->
+    <g transform="translate(130, 160)">
+      <polygon points="0,-60 52,-30 52,30 0,60 -52,30 -52,-30" fill="#1E1B4B" fill-opacity="0.45" stroke="#8B5CF6" stroke-width="1.8"/>
+      <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="5 3"/>
+      <!-- PE Byte Pattern Waveform -->
+      <polyline points="-30,4 -18,4 -12,-14 -4,16 6,-18 14,10 20,4 30,4" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Precision Targeting Crosshairs -->
+      <line x1="0" y1="-60" x2="0" y2="-46" stroke="#C4B5FD" stroke-width="2"/>
+      <line x1="0" y1="46" x2="0" y2="60" stroke="#C4B5FD" stroke-width="2"/>
+      <line x1="-52" y1="0" x2="-38" y2="0" stroke="#C4B5FD" stroke-width="2"/>
+      <line x1="38" y1="0" x2="52" y2="0" stroke="#C4B5FD" stroke-width="2"/>
+      <!-- Highlight Nodes -->
+      <circle cx="-12" cy="-14" r="3" fill="#C084FC"/>
+      <circle cx="6" cy="-18" r="3.5" fill="#38BDF8"/>
+      <circle cx="52" cy="-30" r="3" fill="#8B5CF6"/>
+    </g>
+
+    <!-- Center Typography -->
+    <g transform="translate(232, 0)">
+      <text x="0" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#A78BFA">QQNT · LITELOADER UTILITY</text>
+      <text x="0" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="800" letter-spacing="0.8" fill="url(#llf-dark-wordmark)">LiteLoaderFixerR</text>
+      <text x="0" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" fill="#94A3B8">基于 PeNet 特征扫描定位 QQNT 关键函数的修复原型</text>
+
+      <g transform="translate(0, 224)" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+        <rect x="0" y="0" width="118" height="28" rx="6" fill="#1E1438" stroke="#8B5CF6" stroke-opacity="0.55"/>
+        <text x="59" y="14" text-anchor="middle" dominant-baseline="central" fill="#C4B5FD">C# · .NET 8</text>
+
+        <rect x="130" y="0" width="118" height="28" rx="6" fill="#0C2236" stroke="#38BDF8" stroke-opacity="0.5"/>
+        <text x="189" y="14" text-anchor="middle" dominant-baseline="central" fill="#7DD3FC">WPF · PeNet</text>
+
+        <rect x="260" y="0" width="134" height="28" rx="6" fill="#1E1B3A" stroke="#C084FC" stroke-opacity="0.45"/>
+        <text x="327" y="14" text-anchor="middle" dominant-baseline="central" fill="#E9D5FF">PE 函数特征匹配</text>
+      </g>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="868" y1="48" x2="868" y2="272" stroke="#232046" stroke-width="1"/>
+
+    <!-- Right PE Analysis Panel -->
+    <g transform="translate(892, 52)">
+      <rect x="0" y="0" width="276" height="216" rx="10" fill="#09091A" fill-opacity="0.84" stroke="#2B2654" stroke-width="1"/>
+      <text x="14" y="22" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#A78BFA">FUNCTION ENGINE · PENET</text>
+      <line x1="0" y1="32" x2="276" y2="32" stroke="#2B2654" stroke-width="1"/>
+
+      <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11">
+        <text x="14" y="56" fill="#7DD3FC">[REG] Uninstall\QQ -&gt; QQ.exe</text>
+        <text x="14" y="78" fill="#E2E8F0">[EXP] CompileFunctionInternal</text>
+        <text x="14" y="100" fill="#94A3B8">[SIG] slice: 115 raw bytes</text>
+        <text x="14" y="122" fill="#C4B5FD">[RVA] offset - raw + va</text>
+        <line x1="14" y1="140" x2="262" y2="140" stroke="#2B2654" stroke-width="1" stroke-dasharray="3 3"/>
+        <text x="14" y="162" fill="#34D399">[HIT] rvas.Count == 1 -&gt; 就绪</text>
+        <text x="14" y="186" fill="#FBBF24">[WIP] FixQQ_Click: pending</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#2B2654" stroke-width="1.2"/>
+</svg>
